@@ -1,0 +1,10 @@
+[package]
+name = "redis-demo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+redis = { path = "../redis-rs/redis", features = ["acl", "geospatial", "num-bigint", "script", "streams", "tls-rustls"] }
+rustls = { version = "0.23.36", features = ["aws-lc-rs", "logging", "prefer-post-quantum", "std", "tls12", "aws_lc_rs"] }
+libunftp = {path = "../libunftp"}
+# unftp-sbe-opendal = {path = "../unftp-sbe-opendal/"}
